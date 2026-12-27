@@ -1,0 +1,1 @@
+print("nho my duyen qua")
